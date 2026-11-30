@@ -60,6 +60,12 @@ flutter:
   # To add assets to your application, add an assets section, like this:
   assets:
     - assets/image.png
+    - assets/hotel_room.jpg
+    - assets/city_view.jpg
+    - assets/pool_view.jpg
+    - assets/plane_sit.jpg
+    - assets/visa_card.jpg
+    - assets/barcode.png
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see
